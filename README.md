@@ -23,6 +23,9 @@ Model-selection experiments using train / cross-validation / test splits, featur
 
 **Note:** This notebook depends on additional data and helper files.
 
+### [`server_anomaly_detection.ipynb`](server_anomaly_detection.ipynb)
+Gaussian anomaly detection for server telemetry using NumPy and Matplotlib: feature-wise density estimation, log-density scoring, F1-based threshold selection, precision/recall, and visual inspection of outliers. Includes a reproducible synthetic-data demonstration with separate training, validation and test splits, plus three archived plots and original validation results (F1 = 0.875 and 0.6154) from a course-based experiment. The original course datasets are not included. Adapted from the DeepLearning.AI / Stanford Online Machine Learning Specialization; intended for learning and portfolio purposes.
+
 ## Why these notebooks are grouped together
 
 These are focused learning implementations and experiments rather than full standalone applied projects. Grouping them keeps the GitHub profile clean while still showing the underlying ML fundamentals and progression from manual implementations to library-based workflows.
